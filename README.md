@@ -16,9 +16,6 @@ src="https://img.shields.io/github/followers/TOMI0KA1?logo=github&style=for-the-
 ### Badges
 
 <b>My GitHub Stats</b>
-
-<a href="http://www.github.com/TOMI0KA1"><img src="https://github-readme-stats.vercel.app/api?username=TOMI0KA1&show_icons=true&hide=&count_private=true&title_color=facc15&text_color=0f172a&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="TOMI0KA1's GitHub stats" /></a>
-
 <a href="http://www.github.com/TOMI0KA1"><img src="https://github-readme-streak-stats.herokuapp.com/?user=TOMI0KA1&stroke=0f172a&background=1c1917&ring=facc15&fire=facc15&currStreakNum=0f172a&currStreakLabel=facc15&sideNums=0f172a&sideLabels=0f172a&dates=0f172a&hide_border=true" /></a>
 
 <a href="https://github.com/TOMI0KA1" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TOMI0KA1&langs_count=10&title_color=facc15&text_color=0f172a&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
